@@ -18,11 +18,18 @@ async function saveVote(pollId, choice) {
   localStorage.setItem(pollId, choice);
 }
 
+const sampleVotes = {
+  debate_1: { yes: 10, no: 10 },
+  debate_2: { yes: 17, no: 33 },
+  debate_3: { yes: 11, no: 9 },
+};
+
 async function getVotes(pollId) {
   const mine = localStorage.getItem(pollId);
+  const sample = sampleVotes[pollId] || { yes: 0, no: 0 };
   return {
-    yes: mine === "yes" ? 1 : 0,
-    no: mine === "no" ? 1 : 0,
+    yes: sample.yes + (mine === "yes" ? 1 : 0),
+    no: sample.no + (mine === "no" ? 1 : 0),
     mine,
   };
 }
