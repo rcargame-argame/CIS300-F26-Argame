@@ -39,6 +39,27 @@
 
             <h3>Contact</h3>
             <p>If you want to reach out, you can email me at <a href="mailto:rcargame@asu.edu">rcargame@asu.edu</a>.</p>
+            <section id="feedback">
+              <h2>Feedback</h2>
+              <form action="#" method="POST">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+                <label for="topic">What's your feedback about?</label>
+                  <select id="topic" name="topic" required>
+                    <option value="">Choose one</option>
+                    <option value="posts">Posts</option>
+                    <option value="debates">Debates</option>
+                    <option value="debate-suggestion">Suggest a debate topic</option>
+                    <option value="reading-list">Reading List</option>
+                    <option value="other">Other</option>
+                  </select>
+                <label for="comment">Comment</label>
+                <textarea id="comment" name="comment" rows="6" required></textarea>
+                <button type="submit">Send Feedback</button>
+              </form>
+            </section>
         </div>
     </main>
     
