@@ -1,6 +1,6 @@
 document.querySelectorAll(".home_debates").forEach((form) => {
   const inputs = form.querySelectorAll(".vote_input");
-  const pollId = inputs[0].name; // "debate_1", "debate_2", ...
+  const pollId = inputs[0].name;
 
   inputs.forEach((input) => {
     input.value = input.id.endsWith("_yes") ? "yes" : "no";
@@ -13,7 +13,6 @@ document.querySelectorAll(".home_debates").forEach((form) => {
   showResults(form, pollId);
 });
 
-// These two functions are the only ones that touch storage
 async function saveVote(pollId, choice) {
   localStorage.setItem(pollId, choice);
 }
