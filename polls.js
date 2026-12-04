@@ -22,6 +22,9 @@ const sampleVotes = {
   debate_1: { yes: 10, no: 10 },
   debate_2: { yes: 17, no: 33 },
   debate_3: { yes: 11, no: 9 },
+  debate_4: { yes: 12, no: 13 },
+  debate_5: { yes: 7, no: 18 },
+  debate_6: { yes: 14, no: 11 },
 };
 
 async function getVotes(pollId) {
